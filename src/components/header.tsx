@@ -1,15 +1,56 @@
 import Link from 'next/link';
+import { Search, User, ShoppingCart } from 'lucide-react';
+import { Button } from './ui/button';
+import { Input } from './ui/input';
 
 export function Header() {
+  const navLinks = [
+    { href: '/sofas', label: 'Sofas' },
+    { href: '/beds', label: 'Beds' },
+    { href: '/chairs', label: 'Chairs' },
+    { href: '/tables', label: 'Tables' },
+    { href: '/dining', label: 'Dining' },
+    { href: '/storage', label: 'Storage' },
+  ];
+
   return (
-    <header className="sticky top-0 z-40 w-full border-b bg-background/80 backdrop-blur-sm">
-      <div className="container mx-auto flex h-16 items-center justify-center px-4 md:px-6">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur-sm">
+      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link
           href="/"
-          className="font-headline text-2xl font-bold text-primary md:text-3xl"
+          className="font-headline text-3xl font-bold text-primary md:text-4xl"
         >
           FurnishWeb
         </Link>
+        <nav className="hidden items-center gap-6 lg:flex">
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
+        <div className="flex items-center gap-4">
+          <div className="relative hidden md:block">
+            <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+            <Input
+              type="search"
+              placeholder="Search products..."
+              className="w-full rounded-md bg-secondary pl-10"
+            />
+          </div>
+          <Button variant="ghost" size="icon">
+            <User className="h-5 w-5" />
+            <span className="sr-only">My Account</span>
+          </Button>
+          <Button variant="ghost" size="icon">
+            <ShoppingCart className="h-5 w-5" />
+            <span className="sr-only">Shopping Cart</span>
+          </Button>
+        </div>
       </div>
     </header>
   );
