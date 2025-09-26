@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "carousel-1",
+      "description": "A beautifully arranged modern living room with a comfortable sofa and elegant decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1564078516393-cf04bd966897?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc1ODgwNjQwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "carousel-2",
+      "description": "A close-up of a stylish, modern chair with unique design elements.",
+      "imageUrl": "https://images.unsplash.com/photo-1748887522196-d0e6a23f389a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9kZXJuJTIwY2hhaXJ8ZW58MHx8fHwxNzU4ODI1Nzc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern chair"
+    },
+    {
+      "id": "carousel-3",
+      "description": "A serene and elegant bedroom setup featuring a stylish bed and nightstands.",
+      "imageUrl": "https://images.unsplash.com/photo-1717860477853-9538cf52833c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiZWRyb29tJTIwc2V0fGVufDB8fHx8MTc1ODkxNDc4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bedroom set"
+    },
+    {
+      "id": "product-1",
+      "description": "A single, elegant wooden chair with a classic design.",
+      "imageUrl": "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBjaGFpcnxlbnwwfHx8fDE3NTg4Mjc1OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden chair"
+    },
+    {
+      "id": "product-2",
+      "description": "A luxurious and comfortable velvet sofa in a rich color.",
+      "imageUrl": "https://images.unsplash.com/photo-1672431933410-607f16a7d6f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2ZWx2ZXQlMjBzb2ZhfGVufDB8fHx8MTc1ODg5MjIwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "velvet sofa"
+    },
+    {
+      "id": "product-3",
+      "description": "A modern coffee table with a solid marble top.",
+      "imageUrl": "https://images.unsplash.com/photo-1540177656454-3f6c4547bed1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYXJibGUlMjB0YWJsZXxlbnwwfHx8fDE3NTg5MTQ3ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble table"
+    },
+    {
+      "id": "product-4",
+      "description": "A tall, minimalist bookshelf made of dark wood.",
+      "imageUrl": "https://images.unsplash.com/photo-1515542706656-8e6ef17a1521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxib29rc2hlbGZ8ZW58MHx8fHwxNzU4OTE0NzgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bookshelf"
+    },
+    {
+      "id": "product-5",
+      "description": "A sleek arc floor lamp providing overhead light.",
+      "imageUrl": "https://images.unsplash.com/photo-1606425288528-4cebbfc69de7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmbG9vciUyMGxhbXB8ZW58MHx8fHwxNzU4ODI1Nzc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floor lamp"
+    },
+    {
+      "id": "product-6",
+      "description": "A large king-sized bed with a mahogany wood frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1671492542176-670a8daefc7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxraW5nJTIwYmVkfGVufDB8fHx8MTc1ODkxNDc4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "king bed"
+    },
+    {
+      "id": "product-7",
+      "description": "A clean and modern executive desk for a home office.",
+      "imageUrl": "https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvZmZpY2UlMjBkZXNrfGVufDB8fHx8MTc1ODg4NDg1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office desk"
+    },
+    {
+      "id": "product-8",
+      "description": "A rustic dining table set with chairs, perfect for family meals.",
+      "imageUrl": "https://images.unsplash.com/photo-1665934629826-e48c6ab70fde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkaW5pbmclMjBzZXR8ZW58MHx8fHwxNzU4ODAxOTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dining set"
+    }
+  ]
 }
